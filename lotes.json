@@ -1,0 +1,1441 @@
+{
+  "atualizado_em": "2026-12-22 15:33:43 UTC",
+  "total": 205,
+  "lotes": [
+    {
+      "nome": "Quadra A - Lote 1",
+      "quadra": "A",
+      "numero": "1",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-A-Lote-1-43e71e891e9081038910c624ca778d5c"
+    },
+    {
+      "nome": "Quadra A - Lote 2",
+      "quadra": "A",
+      "numero": "2",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-A-Lote-2-43e71e891e90810ea2e3e5485432463a"
+    },
+    {
+      "nome": "Quadra A - Lote 3",
+      "quadra": "A",
+      "numero": "3",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-A-Lote-3-43e71e891e908118a1eeca6e7471f81f"
+    },
+    {
+      "nome": "Quadra A - Lote 4",
+      "quadra": "A",
+      "numero": "4",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-A-Lote-4-43e71e891e9081e4a009d051810a8a3c"
+    },
+    {
+      "nome": "Quadra A - Lote 5",
+      "quadra": "A",
+      "numero": "5",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-A-Lote-5-43e71e891e9081fea827c0cbc4c778cd"
+    },
+    {
+      "nome": "Quadra A - Lote 6",
+      "quadra": "A",
+      "numero": "6",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-A-Lote-6-43e71e891e9081d29a1af5b01e2ae268"
+    },
+    {
+      "nome": "Quadra A - Lote 7",
+      "quadra": "A",
+      "numero": "7",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-A-Lote-7-43e71e891e9081dfb79cf7376f530b5f"
+    },
+    {
+      "nome": "Quadra A - Lote 8",
+      "quadra": "A",
+      "numero": "8",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-A-Lote-8-43e71e891e9081faa3c6cde04bcba0d1"
+    },
+    {
+      "nome": "Quadra A - Lote 9",
+      "quadra": "A",
+      "numero": "9",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-A-Lote-9-43e71e891e90810a9de2ea5a5b2d9e5a"
+    },
+    {
+      "nome": "Quadra B - Lote 1",
+      "quadra": "B",
+      "numero": "1",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-B-Lote-1-43e71e891e9081ac9880fa7c9897a76d"
+    },
+    {
+      "nome": "Quadra B - Lote 2",
+      "quadra": "B",
+      "numero": "2",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-B-Lote-2-43e71e891e90811e9686d62458f91203"
+    },
+    {
+      "nome": "Quadra B - Lote 3",
+      "quadra": "B",
+      "numero": "3",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-B-Lote-3-43e71e891e9081f3bfb3ebf60f55e8bd"
+    },
+    {
+      "nome": "Quadra B - Lote 4",
+      "quadra": "B",
+      "numero": "4",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-B-Lote-4-43e71e891e9081d6b35ec71778677bbd"
+    },
+    {
+      "nome": "Quadra B - Lote 5",
+      "quadra": "B",
+      "numero": "5",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-B-Lote-5-43e71e891e908134a27ef918575e84ad"
+    },
+    {
+      "nome": "Quadra B - Lote 6",
+      "quadra": "B",
+      "numero": "6",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-B-Lote-6-43e71e891e908153afe5d8e8d318e410"
+    },
+    {
+      "nome": "Quadra C - Lote 1",
+      "quadra": "C",
+      "numero": "1",
+      "situacao": "Projeto aprovado sem obra",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-1-43d71e891e90811aafadf4e048178098"
+    },
+    {
+      "nome": "Quadra C - Lote 2",
+      "quadra": "C",
+      "numero": "2",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-2-43d71e891e90815a8ef3c987c1a4fa54"
+    },
+    {
+      "nome": "Quadra C - Lote 3",
+      "quadra": "C",
+      "numero": "3",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-3-43d71e891e9081daa30bc81c029741f2"
+    },
+    {
+      "nome": "Quadra C - Lote 4",
+      "quadra": "C",
+      "numero": "4",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-4-43d71e891e90817d8eace0c9a4bf85c9"
+    },
+    {
+      "nome": "Quadra C - Lote 5",
+      "quadra": "C",
+      "numero": "5",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-5-43d71e891e9081cd99bbded6719d0267"
+    },
+    {
+      "nome": "Quadra C - Lote 6",
+      "quadra": "C",
+      "numero": "6",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-6-43d71e891e9081ddbe43c1c274262283"
+    },
+    {
+      "nome": "Quadra C - Lote 7",
+      "quadra": "C",
+      "numero": "7",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-7-43d71e891e90815fbbaad83980fcefbb"
+    },
+    {
+      "nome": "Quadra C - Lote 8",
+      "quadra": "C",
+      "numero": "8",
+      "situacao": "Projeto aprovado sem obra",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-8-43d71e891e90818d8d00d44b88186ecd"
+    },
+    {
+      "nome": "Quadra C - Lote 9",
+      "quadra": "C",
+      "numero": "9",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-9-43d71e891e90812b970bc678c7b6cbe9"
+    },
+    {
+      "nome": "Quadra C - Lote 10",
+      "quadra": "C",
+      "numero": "10",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-10-43d71e891e90815b9d9fe0fe05dde96a"
+    },
+    {
+      "nome": "Quadra C - Lote 11",
+      "quadra": "C",
+      "numero": "11",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-11-43d71e891e9081128561ee8604a697a0"
+    },
+    {
+      "nome": "Quadra C - Lote 12",
+      "quadra": "C",
+      "numero": "12",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-12-43d71e891e908189a211c46079386450"
+    },
+    {
+      "nome": "Quadra C - Lote 13",
+      "quadra": "C",
+      "numero": "13",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-13-43d71e891e90818893a1fec626a2dd39"
+    },
+    {
+      "nome": "Quadra C - Lote 14",
+      "quadra": "C",
+      "numero": "14",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-14-43d71e891e90814a8611e28ac02a1c16"
+    },
+    {
+      "nome": "Quadra C - Lote 15",
+      "quadra": "C",
+      "numero": "15",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-15-43d71e891e9081a394cce45e13677d8f"
+    },
+    {
+      "nome": "Quadra C - Lote 16",
+      "quadra": "C",
+      "numero": "16",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-16-43d71e891e908119a3e6ff8266a1156d"
+    },
+    {
+      "nome": "Quadra C - Lote 17",
+      "quadra": "C",
+      "numero": "17",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-17-43d71e891e9081bfb893d4b6eb3c4e74"
+    },
+    {
+      "nome": "Quadra C - Lote 18",
+      "quadra": "C",
+      "numero": "18",
+      "situacao": "Projeto aprovado sem obra",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-18-43d71e891e9081bb8eb7c438ea097630"
+    },
+    {
+      "nome": "Quadra C - Lote 19",
+      "quadra": "C",
+      "numero": "19",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-C-Lote-19-43e71e891e9081569079cfca3a79c7d4"
+    },
+    {
+      "nome": "Quadra D - Lote 1",
+      "quadra": "D",
+      "numero": "1",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-D-Lote-1-43e71e891e9081c5bb77cc12a749df1b"
+    },
+    {
+      "nome": "Quadra D - Lote 2",
+      "quadra": "D",
+      "numero": "2",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-D-Lote-2-43e71e891e9081489fffea85ab6c6a53"
+    },
+    {
+      "nome": "Quadra E - Lote 1",
+      "quadra": "E",
+      "numero": "1",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-1-43e71e891e9081d1a112c0b34a1e8571"
+    },
+    {
+      "nome": "Quadra E - Lote 2",
+      "quadra": "E",
+      "numero": "2",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-2-43e71e891e908136aabdd0efcb924ef4"
+    },
+    {
+      "nome": "Quadra E - Lote 3",
+      "quadra": "E",
+      "numero": "3",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-3-43e71e891e908178b6b8fab5c32fdc70"
+    },
+    {
+      "nome": "Quadra E - Lote 4",
+      "quadra": "E",
+      "numero": "4",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-4-43e71e891e9081aebc2ad3d18a98ce51"
+    },
+    {
+      "nome": "Quadra E - Lote 5",
+      "quadra": "E",
+      "numero": "5",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-5-43e71e891e90814eac85e0d1e436b4c4"
+    },
+    {
+      "nome": "Quadra E - Lote 6",
+      "quadra": "E",
+      "numero": "6",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-6-43e71e891e9081989297f601b753aad5"
+    },
+    {
+      "nome": "Quadra E - Lote 7",
+      "quadra": "E",
+      "numero": "7",
+      "situacao": "Projeto aprovado sem obra",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-7-43e71e891e9081d8a548e10c35fa7c03"
+    },
+    {
+      "nome": "Quadra E - Lote 8",
+      "quadra": "E",
+      "numero": "8",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-8-43e71e891e90819db1a2cce715c4efb0"
+    },
+    {
+      "nome": "Quadra E - Lote 9",
+      "quadra": "E",
+      "numero": "9",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-9-43e71e891e9081aeb3dfc5e0006737f4"
+    },
+    {
+      "nome": "Quadra E - Lote 10",
+      "quadra": "E",
+      "numero": "10",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-10-43e71e891e9081e4bd64eb3d4516b988"
+    },
+    {
+      "nome": "Quadra E - Lote 11",
+      "quadra": "E",
+      "numero": "11",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-11-43e71e891e90815ab322f03df739cf81"
+    },
+    {
+      "nome": "Quadra E - Lote 12",
+      "quadra": "E",
+      "numero": "12",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-12-43e71e891e9081b6a298e6aaf5314ed3"
+    },
+    {
+      "nome": "Quadra E - Lote 13",
+      "quadra": "E",
+      "numero": "13",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-13-43e71e891e9081c491bcc3119d6f6061"
+    },
+    {
+      "nome": "Quadra E - Lote 14",
+      "quadra": "E",
+      "numero": "14",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-14-43e71e891e908178b9fceafade49f802"
+    },
+    {
+      "nome": "Quadra E - Lote 15",
+      "quadra": "E",
+      "numero": "15",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-15-43e71e891e90819f87defb451e6d818d"
+    },
+    {
+      "nome": "Quadra E - Lote 16",
+      "quadra": "E",
+      "numero": "16",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-16-43e71e891e908158948efc31f69c3f91"
+    },
+    {
+      "nome": "Quadra E - Lote 17",
+      "quadra": "E",
+      "numero": "17",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-17-43e71e891e9081c5ad2dede994adbd83"
+    },
+    {
+      "nome": "Quadra E - Lote 18",
+      "quadra": "E",
+      "numero": "18",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-18-43e71e891e908133af3cf524de17b436"
+    },
+    {
+      "nome": "Quadra E - Lote 19",
+      "quadra": "E",
+      "numero": "19",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-19-43e71e891e9081cf9efbfb419c7bd046"
+    },
+    {
+      "nome": "Quadra E - Lote 20",
+      "quadra": "E",
+      "numero": "20",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-20-43e71e891e908191bb4ed6f2ea67aa3b"
+    },
+    {
+      "nome": "Quadra E - Lote 21",
+      "quadra": "E",
+      "numero": "21",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-21-43e71e891e908136b575da429bb96c4f"
+    },
+    {
+      "nome": "Quadra E - Lote 22",
+      "quadra": "E",
+      "numero": "22",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-E-Lote-22-43e71e891e9081258fddde066bb829a3"
+    },
+    {
+      "nome": "Quadra F - Lote 1",
+      "quadra": "F",
+      "numero": "1",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-1-43e71e891e9081809c6bd1e5fff1bf96"
+    },
+    {
+      "nome": "Quadra F - Lote 2",
+      "quadra": "F",
+      "numero": "2",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-2-43e71e891e9081138ad1d36447003ec1"
+    },
+    {
+      "nome": "Quadra F - Lote 3",
+      "quadra": "F",
+      "numero": "3",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-3-43e71e891e90816f8f91f6d8aaa0d950"
+    },
+    {
+      "nome": "Quadra F - Lote 4",
+      "quadra": "F",
+      "numero": "4",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-4-43e71e891e9081479094dde4e1953b00"
+    },
+    {
+      "nome": "Quadra F - Lote 5",
+      "quadra": "F",
+      "numero": "5",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-5-43e71e891e908181a3fbd0fd8f2fa44c"
+    },
+    {
+      "nome": "Quadra F - Lote 6",
+      "quadra": "F",
+      "numero": "6",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-6-43e71e891e90819cb521c70408577293"
+    },
+    {
+      "nome": "Quadra F - Lote 7",
+      "quadra": "F",
+      "numero": "7",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-7-43e71e891e9081b3aa8cd351f96a4c0a"
+    },
+    {
+      "nome": "Quadra F - Lote 8",
+      "quadra": "F",
+      "numero": "8",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-8-43e71e891e9081318e36d7c3cfa46058"
+    },
+    {
+      "nome": "Quadra F - Lote 9",
+      "quadra": "F",
+      "numero": "9",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-9-43e71e891e9081f29e6df0bc35b1f554"
+    },
+    {
+      "nome": "Quadra F - Lote 10",
+      "quadra": "F",
+      "numero": "10",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-10-43e71e891e9081a5a8a6cc69e85e33b1"
+    },
+    {
+      "nome": "Quadra F - Lote 11",
+      "quadra": "F",
+      "numero": "11",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-11-43e71e891e9081dca109e0fb7b4f0dcc"
+    },
+    {
+      "nome": "Quadra F - Lote 12",
+      "quadra": "F",
+      "numero": "12",
+      "situacao": "Projeto aprovado sem obra",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-12-43e71e891e90810db7b4f05a2b4b658f"
+    },
+    {
+      "nome": "Quadra F - Lote 13",
+      "quadra": "F",
+      "numero": "13",
+      "situacao": "Projeto aprovado sem obra",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-13-43e71e891e9081f48943f709fb34cbcf"
+    },
+    {
+      "nome": "Quadra F - Lote 14",
+      "quadra": "F",
+      "numero": "14",
+      "situacao": "Projeto aprovado sem obra",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-14-43e71e891e908138ad47e45186aecfd8"
+    },
+    {
+      "nome": "Quadra F - Lote 15",
+      "quadra": "F",
+      "numero": "15",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-15-43e71e891e908169a70be2598b210c1f"
+    },
+    {
+      "nome": "Quadra F - Lote 16",
+      "quadra": "F",
+      "numero": "16",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-16-43e71e891e908151bda4f8c1d53c4c50"
+    },
+    {
+      "nome": "Quadra F - Lote 17",
+      "quadra": "F",
+      "numero": "17",
+      "situacao": "Projeto aprovado sem obra",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-17-43e71e891e90816f89fed9c6008f4593"
+    },
+    {
+      "nome": "Quadra F - Lote 18",
+      "quadra": "F",
+      "numero": "18",
+      "situacao": "Projeto aprovado sem obra",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-18-43e71e891e9081d88717f3f5689da272"
+    },
+    {
+      "nome": "Quadra F - Lote 19",
+      "quadra": "F",
+      "numero": "19",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-19-43e71e891e9081ceb017cdbfb083faf0"
+    },
+    {
+      "nome": "Quadra F - Lote 20",
+      "quadra": "F",
+      "numero": "20",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-20-43e71e891e90811fb427d59add49b5c2"
+    },
+    {
+      "nome": "Quadra F - Lote 21",
+      "quadra": "F",
+      "numero": "21",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-21-43e71e891e90810e9404e8bf17b9bf76"
+    },
+    {
+      "nome": "Quadra F - Lote 22",
+      "quadra": "F",
+      "numero": "22",
+      "situacao": "Projeto aprovado sem obra",
+      "url": "https://app.notion.com/p/Quadra-F-Lote-22-43e71e891e90812ca8c4da228b79604a"
+    },
+    {
+      "nome": "Quadra G - Lote 1",
+      "quadra": "G",
+      "numero": "1",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-G-Lote-1-43e71e891e90813fa5fce794888f5865"
+    },
+    {
+      "nome": "Quadra G - Lote 2",
+      "quadra": "G",
+      "numero": "2",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-G-Lote-2-43e71e891e9081feb24dfba38726fb0f"
+    },
+    {
+      "nome": "Quadra G - Lote 3",
+      "quadra": "G",
+      "numero": "3",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-G-Lote-3-43e71e891e9081f3af4dd1f38d758c70"
+    },
+    {
+      "nome": "Quadra G - Lote 4",
+      "quadra": "G",
+      "numero": "4",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-G-Lote-4-43e71e891e9081b28036ce53bccee2bd"
+    },
+    {
+      "nome": "Quadra G - Lote 5",
+      "quadra": "G",
+      "numero": "5",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-G-Lote-5-43e71e891e9081b58379d48b65eaa186"
+    },
+    {
+      "nome": "Quadra G - Lote 6",
+      "quadra": "G",
+      "numero": "6",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-G-Lote-6-43e71e891e908131acd5ecf70a492527"
+    },
+    {
+      "nome": "Quadra G - Lote 7",
+      "quadra": "G",
+      "numero": "7",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-G-Lote-7-43e71e891e9081f99e38e3edbd8292bf"
+    },
+    {
+      "nome": "Quadra G - Lote 8",
+      "quadra": "G",
+      "numero": "8",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-G-Lote-8-43e71e891e90810689f5e85b87889fb4"
+    },
+    {
+      "nome": "Quadra G - Lote 9",
+      "quadra": "G",
+      "numero": "9",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-G-Lote-9-43e71e891e908172a305f9db56e7559a"
+    },
+    {
+      "nome": "Quadra G - Lote 10",
+      "quadra": "G",
+      "numero": "10",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-G-Lote-10-43e71e891e9081b6970ac2a74021aea9"
+    },
+    {
+      "nome": "Quadra G - Lote 11",
+      "quadra": "G",
+      "numero": "11",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-G-Lote-11-43e71e891e9081b487d4cecfcf895499"
+    },
+    {
+      "nome": "Quadra H - Lote 1",
+      "quadra": "H",
+      "numero": "1",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-H-Lote-1-43e71e891e908131920cdb45fd72042f"
+    },
+    {
+      "nome": "Quadra H - Lote 2",
+      "quadra": "H",
+      "numero": "2",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-H-Lote-2-43e71e891e9081388cdee201fd4d5986"
+    },
+    {
+      "nome": "Quadra H - Lote 3",
+      "quadra": "H",
+      "numero": "3",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-H-Lote-3-43e71e891e9081d0ac06f021e420c91e"
+    },
+    {
+      "nome": "Quadra H - Lote 4",
+      "quadra": "H",
+      "numero": "4",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-H-Lote-4-43e71e891e908108be29e91f6f6ebe48"
+    },
+    {
+      "nome": "Quadra H - Lote 5",
+      "quadra": "H",
+      "numero": "5",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-H-Lote-5-43e71e891e90810eb1bbe67ff4c371f0"
+    },
+    {
+      "nome": "Quadra H - Lote 6",
+      "quadra": "H",
+      "numero": "6",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-H-Lote-6-43e71e891e90810abdced4467f94d8b3"
+    },
+    {
+      "nome": "Quadra H - Lote 7",
+      "quadra": "H",
+      "numero": "7",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-H-Lote-7-43e71e891e90815a8068ca8bc719c848"
+    },
+    {
+      "nome": "Quadra H - Lote 8",
+      "quadra": "H",
+      "numero": "8",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-H-Lote-8-43e71e891e908117bb27cae87a4fff48"
+    },
+    {
+      "nome": "Quadra H - Lote 9",
+      "quadra": "H",
+      "numero": "9",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-H-Lote-9-43e71e891e90812486a4e9384c13313d"
+    },
+    {
+      "nome": "Quadra H - Lote 10",
+      "quadra": "H",
+      "numero": "10",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-H-Lote-10-43e71e891e9081a4bdc1ce70acd18522"
+    },
+    {
+      "nome": "Quadra H - Lote 11",
+      "quadra": "H",
+      "numero": "11",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-H-Lote-11-43e71e891e908113b7cbd3c66f46ed85"
+    },
+    {
+      "nome": "Quadra H - Lote 12",
+      "quadra": "H",
+      "numero": "12",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-H-Lote-12-43e71e891e90819cb842cf7f19f31867"
+    },
+    {
+      "nome": "Quadra I - Lote 1",
+      "quadra": "I",
+      "numero": "1",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-I-Lote-1-43e71e891e908134b2d3f0ecccba7eb1"
+    },
+    {
+      "nome": "Quadra I - Lote 2",
+      "quadra": "I",
+      "numero": "2",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-I-Lote-2-43e71e891e908189b347c1ce2d4e74f1"
+    },
+    {
+      "nome": "Quadra I - Lote 3",
+      "quadra": "I",
+      "numero": "3",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-I-Lote-3-43e71e891e9081b5b7a7dba6fa5c6fb9"
+    },
+    {
+      "nome": "Quadra I - Lote 4",
+      "quadra": "I",
+      "numero": "4",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-I-Lote-4-43e71e891e9081d28a6ddd9f7dd023d8"
+    },
+    {
+      "nome": "Quadra I - Lote 5",
+      "quadra": "I",
+      "numero": "5",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-I-Lote-5-43e71e891e9081189f37f57957368ff7"
+    },
+    {
+      "nome": "Quadra I - Lote 6",
+      "quadra": "I",
+      "numero": "6",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-I-Lote-6-43e71e891e908102a8a1f7fb298dec32"
+    },
+    {
+      "nome": "Quadra I - Lote 7",
+      "quadra": "I",
+      "numero": "7",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-I-Lote-7-43e71e891e90814a88a4df76a4a264de"
+    },
+    {
+      "nome": "Quadra I - Lote 8",
+      "quadra": "I",
+      "numero": "8",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-I-Lote-8-43e71e891e908123a40ec65b73e7e906"
+    },
+    {
+      "nome": "Quadra I - Lote 9",
+      "quadra": "I",
+      "numero": "9",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-I-Lote-9-43e71e891e9081b1b5d8fd9953619e55"
+    },
+    {
+      "nome": "Quadra I - Lote 10",
+      "quadra": "I",
+      "numero": "10",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-I-Lote-10-43e71e891e90818c9a44e7fa461d54e2"
+    },
+    {
+      "nome": "Quadra I - Lote 11",
+      "quadra": "I",
+      "numero": "11",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-I-Lote-11-43e71e891e9081498d3ae2675e0106b9"
+    },
+    {
+      "nome": "Quadra J - Lote 1",
+      "quadra": "J",
+      "numero": "1",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-1-43e71e891e90815a98e8e8073266fa83"
+    },
+    {
+      "nome": "Quadra J - Lote 2",
+      "quadra": "J",
+      "numero": "2",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-2-43e71e891e908195b9ddd3ef2b2072c2"
+    },
+    {
+      "nome": "Quadra J - Lote 3",
+      "quadra": "J",
+      "numero": "3",
+      "situacao": "Projeto aprovado sem obra",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-3-43e71e891e908123b7cbfcf60355136c"
+    },
+    {
+      "nome": "Quadra J - Lote 4",
+      "quadra": "J",
+      "numero": "4",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-4-43e71e891e9081f89f13c4f0a0a09351"
+    },
+    {
+      "nome": "Quadra J - Lote 5",
+      "quadra": "J",
+      "numero": "5",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-5-43e71e891e908109bbe1ee54314aeaaf"
+    },
+    {
+      "nome": "Quadra J - Lote 6",
+      "quadra": "J",
+      "numero": "6",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-6-43e71e891e908154b7a8dea123e3c9e4"
+    },
+    {
+      "nome": "Quadra J - Lote 7",
+      "quadra": "J",
+      "numero": "7",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-7-43e71e891e908155ac75f61a9c331bb9"
+    },
+    {
+      "nome": "Quadra J - Lote 8",
+      "quadra": "J",
+      "numero": "8",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-8-43e71e891e90818783fbf5cc56608db7"
+    },
+    {
+      "nome": "Quadra J - Lote 9",
+      "quadra": "J",
+      "numero": "9",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-9-43e71e891e9081fcb0ebf8c971a9c88a"
+    },
+    {
+      "nome": "Quadra J - Lote 10",
+      "quadra": "J",
+      "numero": "10",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-10-43e71e891e9081d280a9caefabb29f08"
+    },
+    {
+      "nome": "Quadra J - Lote 11",
+      "quadra": "J",
+      "numero": "11",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-11-43e71e891e9081a2a709c67f6767be0d"
+    },
+    {
+      "nome": "Quadra J - Lote 12",
+      "quadra": "J",
+      "numero": "12",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-12-43e71e891e9081e19cd5cb4a941acbca"
+    },
+    {
+      "nome": "Quadra J - Lote 13",
+      "quadra": "J",
+      "numero": "13",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-13-43e71e891e90819a938ef0f0eae20c65"
+    },
+    {
+      "nome": "Quadra J - Lote 14",
+      "quadra": "J",
+      "numero": "14",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-14-43e71e891e90812ea828d0b098202ceb"
+    },
+    {
+      "nome": "Quadra J - Lote 15",
+      "quadra": "J",
+      "numero": "15",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-15-43e71e891e9081e1a341da000717dd5a"
+    },
+    {
+      "nome": "Quadra J - Lote 16",
+      "quadra": "J",
+      "numero": "16",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-16-43e71e891e9081cf8282d9f09088ba9a"
+    },
+    {
+      "nome": "Quadra J - Lote 17",
+      "quadra": "J",
+      "numero": "17",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-17-43e71e891e90812ca1e7c578e4e36514"
+    },
+    {
+      "nome": "Quadra J - Lote 18",
+      "quadra": "J",
+      "numero": "18",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-18-43e71e891e9081fbbd62cd9c559e9d82"
+    },
+    {
+      "nome": "Quadra J - Lote 19",
+      "quadra": "J",
+      "numero": "19",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-19-43e71e891e90815c998edacfa33ea5f1"
+    },
+    {
+      "nome": "Quadra J - Lote 20",
+      "quadra": "J",
+      "numero": "20",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-20-43e71e891e908113a3bee2eeac20c15b"
+    },
+    {
+      "nome": "Quadra J - Lote 21",
+      "quadra": "J",
+      "numero": "21",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-21-43e71e891e9081578118e4bb9c99d4e8"
+    },
+    {
+      "nome": "Quadra J - Lote 22",
+      "quadra": "J",
+      "numero": "22",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-J-Lote-22-43e71e891e90810eb5ace96db9dc6d43"
+    },
+    {
+      "nome": "Quadra L - Lote 1",
+      "quadra": "L",
+      "numero": "1",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-L-Lote-1-43e71e891e9081b6b6add02880fdf8a1"
+    },
+    {
+      "nome": "Quadra L - Lote 2",
+      "quadra": "L",
+      "numero": "2",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-L-Lote-2-43e71e891e908187b336d761b6a3f5a1"
+    },
+    {
+      "nome": "Quadra L - Lote 3",
+      "quadra": "L",
+      "numero": "3",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-L-Lote-3-43e71e891e9081fc94c3f7ca08d8d8d5"
+    },
+    {
+      "nome": "Quadra L - Lote 4",
+      "quadra": "L",
+      "numero": "4",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-L-Lote-4-43e71e891e9081bb830feb2f43146d59"
+    },
+    {
+      "nome": "Quadra L - Lote 5",
+      "quadra": "L",
+      "numero": "5",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-L-Lote-5-43e71e891e9081a5b0aeeb1621365aa4"
+    },
+    {
+      "nome": "Quadra L - Lote 6",
+      "quadra": "L",
+      "numero": "6",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-L-Lote-6-43e71e891e9081cfbb6ee59cefe2d4bc"
+    },
+    {
+      "nome": "Quadra L - Lote 7",
+      "quadra": "L",
+      "numero": "7",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-L-Lote-7-43e71e891e90812f8648ef84da840a11"
+    },
+    {
+      "nome": "Quadra L - Lote 8",
+      "quadra": "L",
+      "numero": "8",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-L-Lote-8-43e71e891e9081619ecbeb8156021536"
+    },
+    {
+      "nome": "Quadra M - Lote 1",
+      "quadra": "M",
+      "numero": "1",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-1-43e71e891e908141b90dc7a35c97ba68"
+    },
+    {
+      "nome": "Quadra M - Lote 2",
+      "quadra": "M",
+      "numero": "2",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-2-43e71e891e9081e99025c7c887463315"
+    },
+    {
+      "nome": "Quadra M - Lote 3",
+      "quadra": "M",
+      "numero": "3",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-3-43e71e891e90815683d9e64c1df78f62"
+    },
+    {
+      "nome": "Quadra M - Lote 4",
+      "quadra": "M",
+      "numero": "4",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-4-43e71e891e9081748363ce34c5ac8b07"
+    },
+    {
+      "nome": "Quadra M - Lote 5",
+      "quadra": "M",
+      "numero": "5",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-5-43e71e891e9081738644c804ed56abad"
+    },
+    {
+      "nome": "Quadra M - Lote 6",
+      "quadra": "M",
+      "numero": "6",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-6-43e71e891e908188bdd4c94183b0fc14"
+    },
+    {
+      "nome": "Quadra M - Lote 7",
+      "quadra": "M",
+      "numero": "7",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-7-43e71e891e90819c8c99fb4d54aa9896"
+    },
+    {
+      "nome": "Quadra M - Lote 8",
+      "quadra": "M",
+      "numero": "8",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-8-43e71e891e90816cbe2be06e2d14d27d"
+    },
+    {
+      "nome": "Quadra M - Lote 9",
+      "quadra": "M",
+      "numero": "9",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-9-43e71e891e9081d38cdded63dd668b83"
+    },
+    {
+      "nome": "Quadra M - Lote 10",
+      "quadra": "M",
+      "numero": "10",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-10-43e71e891e90815eab6af5fecc03b696"
+    },
+    {
+      "nome": "Quadra M - Lote 11",
+      "quadra": "M",
+      "numero": "11",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-11-43e71e891e9081e4900ae8ff3d7b8c4b"
+    },
+    {
+      "nome": "Quadra M - Lote 12",
+      "quadra": "M",
+      "numero": "12",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-12-43e71e891e90813fa71ce884d324da32"
+    },
+    {
+      "nome": "Quadra M - Lote 13",
+      "quadra": "M",
+      "numero": "13",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-13-43e71e891e908158b776dcd7f421f682"
+    },
+    {
+      "nome": "Quadra M - Lote 14",
+      "quadra": "M",
+      "numero": "14",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-14-43e71e891e90815f9293d64aea18f65f"
+    },
+    {
+      "nome": "Quadra M - Lote 15",
+      "quadra": "M",
+      "numero": "15",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-15-43e71e891e9081f59772f96cbe2ab2f8"
+    },
+    {
+      "nome": "Quadra M - Lote 16",
+      "quadra": "M",
+      "numero": "16",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-16-43e71e891e908185a738d2ebd3595fe5"
+    },
+    {
+      "nome": "Quadra M - Lote 17",
+      "quadra": "M",
+      "numero": "17",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-17-43e71e891e9081bd8aa1c448b4a73f82"
+    },
+    {
+      "nome": "Quadra M - Lote 18",
+      "quadra": "M",
+      "numero": "18",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-M-Lote-18-43e71e891e9081078439d7cbdb1aaf73"
+    },
+    {
+      "nome": "Quadra N - Lote 1",
+      "quadra": "N",
+      "numero": "1",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-1-43e71e891e90814b8afbef475958ff30"
+    },
+    {
+      "nome": "Quadra N - Lote 2",
+      "quadra": "N",
+      "numero": "2",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-2-43e71e891e908127a2c2f4fb345a29e7"
+    },
+    {
+      "nome": "Quadra N - Lote 3",
+      "quadra": "N",
+      "numero": "3",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-3-43e71e891e9081588383ff1e32c11d72"
+    },
+    {
+      "nome": "Quadra N - Lote 4",
+      "quadra": "N",
+      "numero": "4",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-4-43e71e891e9081179dc2ee73eb7cc533"
+    },
+    {
+      "nome": "Quadra N - Lote 5",
+      "quadra": "N",
+      "numero": "5",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-5-43e71e891e908152bbcfcdd432c6fa5f"
+    },
+    {
+      "nome": "Quadra N - Lote 6",
+      "quadra": "N",
+      "numero": "6",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-6-43e71e891e90816eb3fbe8f53ada9244"
+    },
+    {
+      "nome": "Quadra N - Lote 7",
+      "quadra": "N",
+      "numero": "7",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-7-43e71e891e90811da91af029ac9b81af"
+    },
+    {
+      "nome": "Quadra N - Lote 8",
+      "quadra": "N",
+      "numero": "8",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-8-43e71e891e908176826ac7727dd92b55"
+    },
+    {
+      "nome": "Quadra N - Lote 9",
+      "quadra": "N",
+      "numero": "9",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-9-43e71e891e90811fa6c7f5367222a59d"
+    },
+    {
+      "nome": "Quadra N - Lote 10",
+      "quadra": "N",
+      "numero": "10",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-10-43e71e891e908186b4e0c48968a5e6ae"
+    },
+    {
+      "nome": "Quadra N - Lote 11",
+      "quadra": "N",
+      "numero": "11",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-11-43e71e891e90817da30ce5c8533ae2a9"
+    },
+    {
+      "nome": "Quadra N - Lote 12",
+      "quadra": "N",
+      "numero": "12",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-12-43e71e891e90814fb1fece02e239974d"
+    },
+    {
+      "nome": "Quadra N - Lote 13",
+      "quadra": "N",
+      "numero": "13",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-13-43e71e891e9081f7984fd698887336e6"
+    },
+    {
+      "nome": "Quadra N - Lote 14",
+      "quadra": "N",
+      "numero": "14",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-14-43e71e891e9081c1a9dad7b7cb1cb877"
+    },
+    {
+      "nome": "Quadra N - Lote 15",
+      "quadra": "N",
+      "numero": "15",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-15-43e71e891e908195ad7efc34966031ef"
+    },
+    {
+      "nome": "Quadra N - Lote 16",
+      "quadra": "N",
+      "numero": "16",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-16-43e71e891e908149abddfced3f747471"
+    },
+    {
+      "nome": "Quadra N - Lote 17",
+      "quadra": "N",
+      "numero": "17",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-17-43e71e891e90814792edc1af6d8ffaec"
+    },
+    {
+      "nome": "Quadra N - Lote 18",
+      "quadra": "N",
+      "numero": "18",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-18-43e71e891e908165b716e45d2da8062a"
+    },
+    {
+      "nome": "Quadra N - Lote 19",
+      "quadra": "N",
+      "numero": "19",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-19-43e71e891e90813aa944c1c59ad0a380"
+    },
+    {
+      "nome": "Quadra N - Lote 20",
+      "quadra": "N",
+      "numero": "20",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-N-Lote-20-43e71e891e9081fba55aced7df9aab72"
+    },
+    {
+      "nome": "Quadra O - Lote 1",
+      "quadra": "O",
+      "numero": "1",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-1-43e71e891e9081849534efcfd9437668"
+    },
+    {
+      "nome": "Quadra O - Lote 2",
+      "quadra": "O",
+      "numero": "2",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-2-43e71e891e90811495edd45a0c00f4ed"
+    },
+    {
+      "nome": "Quadra O - Lote 3",
+      "quadra": "O",
+      "numero": "3",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-3-43e71e891e908152bd9cd46f5d59e02a"
+    },
+    {
+      "nome": "Quadra O - Lote 4",
+      "quadra": "O",
+      "numero": "4",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-4-43e71e891e9081e2b3d0ddd93b17dfec"
+    },
+    {
+      "nome": "Quadra O - Lote 5",
+      "quadra": "O",
+      "numero": "5",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-5-43e71e891e9081fcab57fe70a6e1c60f"
+    },
+    {
+      "nome": "Quadra O - Lote 6",
+      "quadra": "O",
+      "numero": "6",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-6-43e71e891e908115a7cbea7a0745e4ff"
+    },
+    {
+      "nome": "Quadra O - Lote 7",
+      "quadra": "O",
+      "numero": "7",
+      "situacao": "Projeto aprovado sem obra",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-7-43e71e891e9081ffa24eca51fdfd1b2a"
+    },
+    {
+      "nome": "Quadra O - Lote 8",
+      "quadra": "O",
+      "numero": "8",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-8-43e71e891e908175a788dc1bad5d13e7"
+    },
+    {
+      "nome": "Quadra O - Lote 9",
+      "quadra": "O",
+      "numero": "9",
+      "situacao": "Projeto aprovado sem obra",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-9-43e71e891e90810380b2eb1bb0f4b91f"
+    },
+    {
+      "nome": "Quadra O - Lote 10",
+      "quadra": "O",
+      "numero": "10",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-10-43e71e891e908120946deb0124aa8a62"
+    },
+    {
+      "nome": "Quadra O - Lote 11",
+      "quadra": "O",
+      "numero": "11",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-11-43e71e891e90814ba977d0ffda8cfd6e"
+    },
+    {
+      "nome": "Quadra O - Lote 12",
+      "quadra": "O",
+      "numero": "12",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-12-43e71e891e908150b47af7f8cdaada62"
+    },
+    {
+      "nome": "Quadra O - Lote 13",
+      "quadra": "O",
+      "numero": "13",
+      "situacao": "Construção em andamento",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-13-43e71e891e90818db96dd10089d8f801"
+    },
+    {
+      "nome": "Quadra O - Lote 14",
+      "quadra": "O",
+      "numero": "14",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-14-43e71e891e9081f192e9c4ab6432776c"
+    },
+    {
+      "nome": "Quadra O - Lote 15",
+      "quadra": "O",
+      "numero": "15",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-15-43e71e891e9081d391cccf7c710d59f0"
+    },
+    {
+      "nome": "Quadra O - Lote 16",
+      "quadra": "O",
+      "numero": "16",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-16-43e71e891e9081aabf2deb36ca8ce13a"
+    },
+    {
+      "nome": "Quadra O - Lote 17",
+      "quadra": "O",
+      "numero": "17",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-O-Lote-17-43e71e891e90812692aff92711937d09"
+    },
+    {
+      "nome": "Quadra P - Lote 1",
+      "quadra": "P",
+      "numero": "1",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-P-Lote-1-43e71e891e9081f28f25dd3385f74e9c"
+    },
+    {
+      "nome": "Quadra P - Lote 2",
+      "quadra": "P",
+      "numero": "2",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-P-Lote-2-43e71e891e90812289b1f3234bf42bda"
+    },
+    {
+      "nome": "Quadra P - Lote 3",
+      "quadra": "P",
+      "numero": "3",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-P-Lote-3-43e71e891e908154ab08f059cf17e3f1"
+    },
+    {
+      "nome": "Quadra P - Lote 4",
+      "quadra": "P",
+      "numero": "4",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-P-Lote-4-43e71e891e9081f985f0e8053b15c169"
+    },
+    {
+      "nome": "Quadra P - Lote 5",
+      "quadra": "P",
+      "numero": "5",
+      "situacao": "Lote sem projeto",
+      "url": "https://app.notion.com/p/Quadra-P-Lote-5-43e71e891e9081f5bc7ee4381e6c4a97"
+    },
+    {
+      "nome": "Quadra P - Lote 6",
+      "quadra": "P",
+      "numero": "6",
+      "situacao": "Casa concluída",
+      "url": "https://app.notion.com/p/Quadra-P-Lote-6-43e71e891e9081c796accdefedaa61b9"
+    }
+  ]
+}
