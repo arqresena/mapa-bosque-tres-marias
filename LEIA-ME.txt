@@ -1,0 +1,12 @@
+MAPA BOSQUE TRES MARIAS — ARQUIVOS PARA O GITHUB
+
+1) Envie index.html, planta.png e sync_notion.py para a raiz do repositório.
+2) Crie a pasta .github/workflows e envie sync-notion.yml para dentro dela.
+3) O segredo NOTION_TOKEN já deve estar cadastrado em Settings > Secrets and variables > Actions.
+4) Na aba Actions, execute “Sincronizar lotes do Notion” > Run workflow.
+5) O GitHub Pages publicará index.html. O workflow atualiza lotes.json a cada 15 minutos.
+
+IMPORTANTE:
+- O site apresenta a planta neutra e um diretório pesquisável com links e cores de status; ainda não há polígonos individuais clicáveis na planta.
+- A conexão do Notion deve ter acesso somente à base Lotes e Terrenos.
+- Se o fluxo falhar, abra Actions > execução com falha > logs; não compartilhe tokens em prints.
