@@ -1,0 +1,7 @@
+{
+  "metodo": "segmentação dos limites visíveis na planta neutra",
+  "areas_detectadas": 181,
+  "nota": "Removidas também as duas áreas marcadas em vermelho na faixa diagonal inferior central, conforme indicação do usuário. As áreas já removidas nas extremidades esquerda e direita permanecem excluídas. Os cadastros do Notion foram preservados.",
+  "areas_removidas_nesta_revisao": 2,
+  "lote_1_extremidade_esquerda": "incluído e preservado conforme confirmação da usuária"
+}
