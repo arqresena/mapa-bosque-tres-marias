@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23 13:00:26 UTC",
+  "atualizado_em": "2026-12-23 14:05:09 UTC",
   "total": 205,
   "lotes": [
     {
@@ -20,7 +20,7 @@
       "nome": "Quadra A - Lote 3",
       "quadra": "A",
       "numero": "3",
-      "situacao": "Lote sem projeto",
+      "situacao": "Projeto aprovado sem obra",
       "url": "https://app.notion.com/p/Quadra-A-Lote-3-43e71e891e908118a1eeca6e7471f81f"
     },
     {
@@ -139,7 +139,7 @@
       "nome": "Quadra C - Lote 5",
       "quadra": "C",
       "numero": "5",
-      "situacao": "Lote sem projeto",
+      "situacao": "Projeto em análise",
       "url": "https://app.notion.com/p/Quadra-C-Lote-5-43d71e891e9081cd99bbded6719d0267"
     },
     {
@@ -482,7 +482,7 @@
       "nome": "Quadra F - Lote 11",
       "quadra": "F",
       "numero": "11",
-      "situacao": "Lote sem projeto",
+      "situacao": "Projeto em análise",
       "url": "https://app.notion.com/p/Quadra-F-Lote-11-43e71e891e9081dca109e0fb7b4f0dcc"
     },
     {
